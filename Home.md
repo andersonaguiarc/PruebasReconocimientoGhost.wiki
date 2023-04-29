@@ -7,6 +7,6 @@
 
 > A continuación se relacionan las diferentes incidencias encontradas tanto en cypress como puppet
 
-| Id  | Titulo |
-| -- | -- |
-| x | x |
+| Id  | App | Titulo |
+| -- | -- | -- |
+| x | Cypress ó puppet | x |
