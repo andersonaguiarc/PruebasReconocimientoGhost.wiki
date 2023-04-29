@@ -1,7 +1,7 @@
 # Entrega
 
 - [Análisis Cypress y Puppet](análisis-cyspress-puppet)
-- [Reporte Cyspress](https://github.com/andersonaguiarc/PruebasReconocimientoGhost/wiki/reporte-cypress)
+- [Reporte Cyspress](reporte-cypress)
 - [Reporte Puppet](reporte-puppet)
 - Incidencias
 
