@@ -1,5 +1,5 @@
 # Análisis cyspress & puppet
-- Conclusiones del uso de monkeys y rippers
+- Estas herramientas que apoyan la ejecución de pruebas aleatorias y de exploración sistemática tienen la ventaja de determinar escenarios aislados que no son tenidos en cuenta normalmente en las pruebas manuales, lo que permite identificar comportamientos susceptibles a errores y poder tenerlos presentes para diseñar pruebas de unidad y/o integración.
 
 # Pros/Contras 
 ## Monkeys
