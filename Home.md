@@ -9,4 +9,4 @@
 
 | Id  | App | Titulo |
 | -- | -- | -- |
-| x | Cypress ó puppet | x |
+| INC01 | Cypress | [INC01 - The browser never connected. Something is wrong. The tests cannot run. Aborting...](https://github.com/andersonaguiarc/PruebasReconocimientoGhost/issues/1) |
