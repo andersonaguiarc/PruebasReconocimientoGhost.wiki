@@ -6,8 +6,8 @@ A continuación, se presenta el reporte de puppet
 | -- | -- |
 | Ghost:      |  3.41.1                                   |
 | Browser:      |  Google Chromium                      |
-| Node Version: |  v12.22.12 (/usr/local/bin/node)               |
-| playwright Version: |  ^0.11.1              |
+| Node: |  v12.22.12 (/usr/local/bin/node)               |
+| playwright: |  ^0.11.1              |
 
 ## Resultado ejecución
 
