@@ -12,6 +12,6 @@
 * El análisis de los resultados no es trivial y requiere un tiempo necesario para identificar los comportamientos de errores reportados.
 
 # Video
-- Estrategia 1
+- [Estrategia 1](https://vimeo.com/822573708?share=copy)
 - [Estrategia 2](https://vimeo.com/822575436?share=copy)
 
