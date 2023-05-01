@@ -11,5 +11,3 @@
 * Necesitan cierto grado de configuración para poder tener una alta cobertura de casos de uso, por ejemplo poder pasar de una pantalla que necesite autenticación. 
 * El análisis de los resultados no es trivial y requiere un tiempo necesario para identificar los comportamientos de errores reportados.
 
-# Video
-- Hace referencia al mismo de las estrategias, (Este mumeral puede sobrar)
