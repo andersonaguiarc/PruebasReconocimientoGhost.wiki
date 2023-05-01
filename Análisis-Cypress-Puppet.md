@@ -1,7 +1,7 @@
 # Análisis cyspress & puppet
 - Estas herramientas que apoyan la ejecución de pruebas aleatorias y de exploración sistemática tienen la ventaja de determinar escenarios aislados que no son tenidos en cuenta normalmente en las pruebas manuales, lo que permite identificar comportamientos susceptibles a errores y poder tenerlos presentes para diseñar pruebas de unidad y/o integración.
 
-# Pros/Contras 
+# Análisis detallado
 ## Monkeys
 * La velocidad de ejecución de los monkeys con considerablemente menor comparada con la ejecución de los rippers.
 * La ejecución de los monkeys genera una alta tasa de eventos inválidos que hacen que se detenga la ejecución de las pruebas.
